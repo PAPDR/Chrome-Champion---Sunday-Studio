@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bprcu2un2avnx"]
+
+[ext_resource type="Script" uid="uid://ciebdsfa4575q" path="res://UI/momentum_bar.gd" id="1_n3jwe"]
+
+[node name="MomentumBar" type="Control" unique_id=1916541713]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n3jwe")
+
+[node name="RightSide" type="ProgressBar" parent="." unique_id=826763505]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 56.0
+offset_right = 256.0
+offset_bottom = 104.0
+grow_horizontal = 2
+step = 1.0
+show_percentage = false
+
+[node name="LeftSide" type="ProgressBar" parent="." unique_id=1178489476]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -256.0
+offset_top = 56.0
+offset_bottom = 104.0
+grow_horizontal = 2
+step = 1.0
+fill_mode = 1
+show_percentage = false
